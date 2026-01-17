@@ -23,4 +23,9 @@ public class Warehouse {
     public Inventory getInventory() {
         return inventory;
     }
+
+    @Override
+    public String toString() {
+        return "Warehouse [Id=" + Id + ", Name=" + Name + ", Location=" + Location + "]";
+    }
 }
